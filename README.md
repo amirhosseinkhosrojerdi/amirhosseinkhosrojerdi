@@ -23,8 +23,7 @@ for parcel and sensor data.
 
 More: [php-ajax-crud](https://github.com/amirhosseinkhosrojerdi/php-ajax-crud) ·
 [breast-cancer-tree-ensembles](https://github.com/amirhosseinkhosrojerdi/breast-cancer-tree-ensembles) ·
-[software-engineering-notes](https://github.com/amirhosseinkhosrojerdi/software-engineering-notes) ·
-[geospatial-notes](https://github.com/amirhosseinkhosrojerdi/geospatial-notes)
+[software-engineering-notes](https://github.com/amirhosseinkhosrojerdi/software-engineering-notes)
 
 ### Contact
 
